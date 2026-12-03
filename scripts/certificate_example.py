@@ -5,7 +5,7 @@ Computes
     (Jensen lower bound and chord upper bound, both attained), quoted in the text as
     c(r1) in [-0.2158, -0.1781] and c(r2) in [0.7549, 0.8363];
   * the dual certificate vectors from a 7200-point linear program, made rigorous by a Lipschitz shift,
-    and their sensitivities. These give the constants of Fig. 1:
+    and their sensitivities. These give the constants of Fig. 2:
         1.3094 * eps + 2*pi*eta/lambda < 0.1767   keeps c(r1) negative,
         2.3458 * eps + 2*pi*eta/lambda < 0.7529   keeps c(r2) positive.
 Usage: python scripts/certificate_example.py [out.json]

@@ -11,7 +11,8 @@ cd "$(dirname "${BASH_SOURCE[0]}")"
 MODE="${1:-quick}"; OUT="${OUT:-out}"; PY="${PY:-python3}"; mkdir -p "$OUT"
 
 quick() {
-  echo "== certificate constants (Fig. 1)";       $PY scripts/certificate_example.py "$OUT/certificate_example.json"
+  echo "== certificate constants (Fig. 2)";       $PY scripts/certificate_example.py "$OUT/certificate_example.json"
+  echo "== second-moment counterexample";         $PY scripts/insufficiency_witness.py "$OUT/insufficiency_witness.json" results/witness/insufficiency_witness.json
   echo "== tables and intervals";                 $PY scripts/tables.py "$OUT"
   echo "== figures";                              $PY scripts/make_figures.py "$OUT"
   echo "== training surrogate, 0.9 lambda";       $PY scripts/e2e_surrogate.py "$OUT/e2e_d09.json" 0.9 > "$OUT/e2e_d09.log"

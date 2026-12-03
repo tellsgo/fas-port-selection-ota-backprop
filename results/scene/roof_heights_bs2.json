@@ -1,0 +1,11 @@
+{
+ "bs_id": 2,
+ "bs_height_m": 31.042,
+ "radius_m": 200.0,
+ "reference_z": 0.0,
+ "n_buildings_scene": 577,
+ "n_buildings_within_radius": 98,
+ "median_roof_height_m": 11.80672311782837,
+ "host_building": "The_Madison_at_Racine",
+ "host_roof_height_m": 30.04167366027832
+}

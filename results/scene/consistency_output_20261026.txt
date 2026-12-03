@@ -1,0 +1,6 @@
+# Reference output of full/consistency_check.py (first run 2026-10-26, bs1, 50 positions, carrier phase included)
+no-phase median [1.    1.    0.998]
+npaths median 28.0
+diffuse False solve s 1.9 median Re rho at [0.01, 0.05, 0.25] [0.999 0.992 0.811] min [0.966 0.626 0.537]
+diffuse True solve s 1.2 median Re rho at [0.01, 0.05, 0.25] [0.999 0.992 0.798] min [0.948 0.629 0.537]
+# 说明：no-phase 一行是未乘载频相位时的结果，即 0.25λ 处中位数 0.998，“几乎不变”。

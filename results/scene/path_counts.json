@@ -1,0 +1,14 @@
+{
+ "bs2_scat0": {
+  "n_queries": 9600,
+  "median_paths": 38.0
+ },
+ "bs2_scat03": {
+  "n_queries": 9600,
+  "median_paths": 727.0
+ },
+ "bs1_scat0": {
+  "n_queries": 9600,
+  "median_paths": 20.0
+ }
+}
